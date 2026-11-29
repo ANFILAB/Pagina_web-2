@@ -1,0 +1,10 @@
+.equipos { padding: 80px 24px; background: #f5f8f7; }
+.equipos-inner { max-width: 1100px; margin: 0 auto; }
+.equipos-eyebrow { color: #1fa774; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; font-size: 0.8rem; }
+.equipos h2 { color: #0b1f33; font-size: 2.2rem; margin: 8px 0 40px; }
+.equipos-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.equipos-card { background: #fff; border-radius: 16px; padding: 24px; text-align: center; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08); }
+.equipos-card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; }
+.equipos-card h3 { color: #0b1f33; margin: 0 0 4px; font-size: 1.1rem; }
+.equipos-cargo { color: #1fa774; font-weight: 600; margin: 0; }
+.equipos-carrera { color: #5b6b7a; margin: 4px 0 0; font-size: 0.9rem; }
